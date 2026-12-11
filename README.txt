@@ -1,0 +1,1 @@
+Serve this folder over HTTPS or run python3 -m http.server 8080 and open http://localhost:8080 on the same computer. Install using Chrome/Edge or Safari Share > Add to Home Screen. For iPhone use HTTPS hosting. No external dependencies. Phrases are stored locally per browser.
